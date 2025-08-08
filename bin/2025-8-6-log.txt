@@ -1,0 +1,9 @@
+16:33:9=>[info]notify service_name:UserServiceRpc
+16:33:9=>[info]notify method_name:UserServiceRpc->Login
+16:33:9=>[info]notify method_name:UserServiceRpc->Register
+16:33:9=>[info]rpc call => UserServiceRpc->Register args:li si123456
+16:35:16=>[info]notify service_name:UserServiceRpc
+16:35:16=>[info]notify method_name:UserServiceRpc->Login
+16:35:16=>[info]notify method_name:UserServiceRpc->Register
+16:35:16=>[info]RpcProvider start service @127.0.0.1:8000
+16:35:16=>[info]rpc call => UserServiceRpc->Register args:li si123456

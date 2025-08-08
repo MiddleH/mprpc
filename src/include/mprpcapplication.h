@@ -1,0 +1,23 @@
+#pragma once
+
+#include "mprpcconfig.h"
+#include "mprpcprovider.h"
+#include "mprpcchannel.h"
+#include "mprpccontroller.h"
+
+// mprpc框架的基础类
+class MprpcApplication
+{
+public:
+    // 初始化框架
+    static void Init(int argc, char **argv);
+    static MprpcApplication& GetInstance();
+    //返回配置信息
+    static MprpcConfig& GetConfig();
+private:
+    static MprpcConfig m_config;
+
+    MprpcApplication() {};
+    MprpcApplication(const MprpcApplication &) = delete;
+    MprpcApplication(MprpcApplication &&) = delete;
+};

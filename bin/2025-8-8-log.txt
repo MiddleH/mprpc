@@ -1,0 +1,13 @@
+10:41:27=>[info]notify service_name:UserServiceRpc
+10:41:27=>[info]notify method_name:UserServiceRpc->Login
+10:41:27=>[info]notify method_name:UserServiceRpc->Register
+10:41:27=>[info]MprpcProvider start service @127.0.0.1:8000
+10:45:0=>[info]notify service_name:UserServiceRpc
+10:45:0=>[info]notify method_name:UserServiceRpc->Login
+10:45:0=>[info]notify method_name:UserServiceRpc->Register
+10:45:0=>[info]MprpcProvider start service @127.0.0.1:8000
+10:59:51=>[info]notify service_name:UserServiceRpc
+10:59:51=>[info]notify method_name:UserServiceRpc->Login
+10:59:51=>[info]notify method_name:UserServiceRpc->Register
+10:59:51=>[info]MprpcProvider start service @127.0.0.1:8000
+10:59:51=>[info]rpc call => UserServiceRpc->Register args:li si123456

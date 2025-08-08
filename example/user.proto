@@ -1,0 +1,42 @@
+syntax ="proto3";
+
+package fixbug;
+
+option cc_generic_services =true;
+
+message ResultCode
+{
+    uint32 err=1;
+    bytes errmsg=2;
+}
+
+message LoginRequest
+{
+    bytes name=1;
+    bytes password=2;
+}
+
+message LoginResponse
+{
+    ResultCode result=1;
+    bool success=2;
+}
+
+message RegisterRequest
+{
+    uint32 userid=1;
+    bytes name=2;
+    bytes password=3;
+}
+
+message RegisterResponse
+{
+    ResultCode result=1;
+    bool success=2;
+}
+
+service UserServiceRpc
+{
+    rpc Login(LoginRequest)returns(LoginResponse);
+    rpc Register(RegisterRequest)returns(RegisterResponse);
+}
